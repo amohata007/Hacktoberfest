@@ -1,3 +1,4 @@
+import utils.session
 import pypdf2
 import pyttsx3
 book=open("ops.pdf","rb")
